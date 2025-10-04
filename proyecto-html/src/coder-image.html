@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Generador de Imagen - Programador Linux</title>
+    <link rel="stylesheet" href="../assets/css/coder-styles.css">
+  </head>
+  <body>
+    <header>
+      <h1>🖥️ Generador de Imagen: Programador Linux</h1>
+      <p>Genera una imagen artística de un programador escribiendo código en Linux en una habitación oscura</p>
+    </header>
+
+    <main>
+      <div class="canvas-container">
+        <canvas id="coderCanvas" width="1200" height="800"></canvas>
+      </div>
+      
+      <div class="controls">
+        <button id="regenerateBtn" class="btn btn-primary">🔄 Regenerar Imagen</button>
+        <button id="downloadBtn" class="btn btn-success">💾 Descargar Imagen</button>
+        
+        <div class="options">
+          <label>
+            <input type="checkbox" id="showGlowEffect" checked>
+            Efecto de brillo del monitor
+          </label>
+          <label>
+            <input type="checkbox" id="showCode" checked>
+            Mostrar código en pantalla
+          </label>
+          <label>
+            <input type="checkbox" id="showKeyboard" checked>
+            Mostrar teclado iluminado
+          </label>
+        </div>
+      </div>
+
+      <div class="description">
+        <h2>Acerca de la imagen</h2>
+        <p>Esta imagen generada representa un ambiente típico de programación nocturna en Linux:</p>
+        <ul>
+          <li>🌙 Habitación oscura con iluminación tenue</li>
+          <li>💻 Monitor con terminal de Linux mostrando código</li>
+          <li>⌨️ Teclado mecánico con retroiluminación</li>
+          <li>☕ Taza de café (elemento esencial)</li>
+          <li>🐧 Detalles de Linux (logo de Tux)</li>
+        </ul>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 Generador de Imagen de Programador. Creado con HTML5 Canvas</p>
+    </footer>
+
+    <script src="../assets/js/coder-generator.js"></script>
+  </body>
+</html>
