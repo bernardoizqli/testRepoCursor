@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Persona escribiendo código en Linux en una habitación oscura">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0f1a"/>
+      <stop offset="100%" stop-color="#00040a"/>
+    </linearGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#4fc3f7" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#4fc3f7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4fc3f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <linearGradient id="deskGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0e141f"/>
+      <stop offset="100%" stop-color="#0a0e17"/>
+    </linearGradient>
+    <linearGradient id="monitorEdgeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222a36"/>
+      <stop offset="100%" stop-color="#131a24"/>
+    </linearGradient>
+    <linearGradient id="chairGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f1726"/>
+      <stop offset="100%" stop-color="#0a0f1c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Habitación oscura -->
+  <rect x="0" y="0" width="1600" height="1000" fill="url(#bgGrad)"/>
+
+  <!-- Resplandor del monitor sobre la habitación -->
+  <ellipse cx="800" cy="470" rx="520" ry="340" fill="url(#screenGlow)" filter="url(#softBlur)"/>
+
+  <!-- Escritorio -->
+  <rect x="220" y="640" width="1160" height="160" fill="url(#deskGrad)"/>
+  <rect x="220" y="790" width="1160" height="10" fill="#0a0e15" opacity="0.8"/>
+
+  <!-- Monitor -->
+  <g transform="translate(520,210)">
+    <rect x="0" y="0" rx="18" ry="18" width="560" height="360" fill="url(#monitorEdgeGrad)" stroke="#0e1622" stroke-width="2"/>
+    <rect x="18" y="18" rx="12" ry="12" width="524" height="324" fill="#0a0f14"/>
+
+    <!-- Led de encendido -->
+    <circle cx="540" cy="12" r="4" fill="#1de9b6"/>
+
+    <!-- Terminal Linux -->
+    <g transform="translate(40,40)">
+      <rect x="0" y="0" width="472" height="260" rx="8" ry="8" fill="#0b1220" stroke="#1f2a3a" stroke-width="1"/>
+      <!-- Barra de título -->
+      <rect x="0" y="0" width="472" height="26" rx="8" ry="8" fill="#0f1a2b"/>
+      <circle cx="16" cy="13" r="5" fill="#f25f58"/>
+      <circle cx="36" cy="13" r="5" fill="#f2c14e"/>
+      <circle cx="56" cy="13" r="5" fill="#62c554"/>
+      <text x="74" y="18" fill="#8fb3d9" font-family="monospace" font-size="14">user@linux:~$</text>
+      
+      <!-- Líneas de código -->
+      <g fill="#3cff9b">
+        <rect x="14" y="48" width="180" height="8" rx="3"/>
+        <rect x="14" y="68" width="250" height="8" rx="3" opacity="0.9"/>
+        <rect x="14" y="88" width="210" height="8" rx="3" opacity="0.8"/>
+        <rect x="14" y="108" width="310" height="8" rx="3" opacity="0.85"/>
+        <rect x="14" y="128" width="270" height="8" rx="3" opacity="0.75"/>
+        <rect x="14" y="148" width="330" height="8" rx="3" opacity="0.9"/>
+        <rect x="14" y="168" width="195" height="8" rx="3" opacity="0.7"/>
+        <rect x="14" y="188" width="260" height="8" rx="3" opacity="0.85"/>
+        <rect x="14" y="208" width="300" height="8" rx="3" opacity="0.8"/>
+      </g>
+      <!-- Cursor -->
+      <rect x="200" y="228" width="10" height="16" fill="#3cff9b">
+        <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Soporte del monitor -->
+    <rect x="260" y="360" width="40" height="40" fill="#1a2330"/>
+    <rect x="210" y="395" width="140" height="18" rx="9" ry="9" fill="#141b27"/>
+  </g>
+
+  <!-- Silla y persona (silueta) -->
+  <g transform="translate(380,420)">
+    <!-- Respaldo de la silla -->
+    <rect x="0" y="-40" width="160" height="200" rx="20" fill="url(#chairGrad)"/>
+    <!-- Asiento -->
+    <rect x="10" y="140" width="180" height="28" rx="14" fill="#0e1422"/>
+    <!-- Base de la silla -->
+    <rect x="70" y="168" width="60" height="16" rx="8" fill="#0c1220"/>
+
+    <!-- Persona -->
+    <g transform="translate(100,30)">
+      <!-- Cabeza -->
+      <circle cx="0" cy="-40" r="28" fill="#0f1624"/>
+      <!-- Cuello -->
+      <rect x="-8" y="-14" width="16" height="12" rx="6" fill="#111a2a"/>
+      <!-- Torso -->
+      <path d="M -60 0 C -20 -10, 20 -10, 60 0 L 60 90 C 20 110, -20 110, -60 90 Z" fill="#10192a"/>
+      <!-- Brazos -->
+      <path d="M -60 20 C -90 40, -70 80, -20 80" fill="none" stroke="#0f1728" stroke-width="18" stroke-linecap="round"/>
+      <path d="M 60 20 C 90 40, 70 80, 20 80" fill="none" stroke="#0f1728" stroke-width="18" stroke-linecap="round"/>
+      <!-- Piernas (sombra) -->
+      <path d="M -20 110 L -20 160 M 20 110 L 20 160" stroke="#0c1422" stroke-width="16" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Teclado y ratón sobre el escritorio -->
+  <g transform="translate(520,628)">
+    <rect x="40" y="0" width="340" height="24" rx="6" fill="#0d1522" stroke="#141d2a"/>
+    <!-- Teclas sugeridas -->
+    <g fill="#1a2536" opacity="0.9">
+      <rect x="58" y="6" width="20" height="12" rx="2"/>
+      <rect x="84" y="6" width="20" height="12" rx="2"/>
+      <rect x="110" y="6" width="20" height="12" rx="2"/>
+      <rect x="136" y="6" width="20" height="12" rx="2"/>
+      <rect x="162" y="6" width="20" height="12" rx="2"/>
+      <rect x="188" y="6" width="20" height="12" rx="2"/>
+      <rect x="214" y="6" width="20" height="12" rx="2"/>
+      <rect x="240" y="6" width="20" height="12" rx="2"/>
+      <rect x="266" y="6" width="20" height="12" rx="2"/>
+      <rect x="292" y="6" width="20" height="12" rx="2"/>
+    </g>
+    <!-- Ratón -->
+    <rect x="410" y="2" width="42" height="20" rx="10" fill="#0d1522" stroke="#141d2a"/>
+    <rect x="431" y="6" width="2" height="12" rx="1" fill="#1a2536"/>
+  </g>
+
+  <!-- Luz ambiental tenue en el suelo -->
+  <ellipse cx="800" cy="820" rx="400" ry="80" fill="#1b2a3a" opacity="0.25" filter="url(#softBlur)"/>
+
+  <!-- Pequeños detalles de ambiente -->
+  <g opacity="0.12" fill="#4fc3f7">
+    <circle cx="1400" cy="180" r="2"/>
+    <circle cx="1300" cy="220" r="1.6"/>
+    <circle cx="1500" cy="260" r="2.4"/>
+  </g>
+
+  <!-- Sutil reflejo del monitor en el escritorio -->
+  <rect x="520" y="610" width="560" height="14" fill="#4fc3f7" opacity="0.08" filter="url(#softBlur)"/>
+</svg>
